@@ -8,4 +8,4 @@ __pycache__/
 *.py[cod]
 
 # raw data & generated results
-reports/tables/
+data/raw/
