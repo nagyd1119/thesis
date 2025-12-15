@@ -1,0 +1,7 @@
+dataset,sampler,best_f1
+adult,random,0.6932704831720047
+bank,random,0.5725070487846872
+creditcard,borderline,0.7715774947171158
+heart,smote,0.8968887893566903
+wine_red,random,0.6007693776189394
+wine_white,smote,0.5828727318491522
