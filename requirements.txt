@@ -5,9 +5,3 @@ scikit-learn
 imbalanced-learn
 matplotlib
 seaborn
-tqdm
-pyyaml
-joblib
-jupyter
-notebook
-ipykernel
