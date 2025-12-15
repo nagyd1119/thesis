@@ -28,7 +28,7 @@ def run_november_experiments(
     rows = []
 
     for dataset_name, loader in DATASETS.items():
-        print(f"\n=== Dataset: {dataset_name} ===")
+        print(f"\nDataset: {dataset_name}")
         X, y = loader()
 
         X = sklearn_missing(X)
@@ -75,7 +75,7 @@ def run_november_experiments(
                                 "pr_auc": np.nan,
                                 "balanced_accuracy": np.nan,
                             })
-                            print(f"  {sampler_name:10s} seed={seed} SKIP ({msg})")
+                            print(f"{sampler_name:10s} seed={seed} SKIP ({msg})")
                             continue
                         else:
                             raise
@@ -108,7 +108,7 @@ def run_november_experiments(
                 metrics["error"] = ""
                 rows.append(metrics)
 
-                print(f"  {sampler_name:10s} seed={seed} "
+                print(f"{sampler_name:10s} seed={seed} "
                       f"F1={metrics['f1_minority']:.3f} PR-AUC={metrics['pr_auc']:.3f}")
 
     df = pd.DataFrame(rows)
