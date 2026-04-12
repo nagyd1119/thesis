@@ -9,4 +9,3 @@ __pycache__/
 
 # raw data & generated results
 data/raw/
-reports/tables/
