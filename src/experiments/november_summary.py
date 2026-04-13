@@ -1,8 +1,8 @@
 from pathlib import Path
 import pandas as pd
 
-IN_PATH = Path("reports/tables/november_results.csv")
-OUT_DIR = Path("reports/tables")
+IN_PATH = Path(__file__).resolve().parent / "reports" / "tables" / "november_results.csv"
+OUT_DIR = Path(__file__).resolve().parent / "reports" / "tables"
 OUT_DIR.mkdir(exist_ok=True, parents=True)
 
 

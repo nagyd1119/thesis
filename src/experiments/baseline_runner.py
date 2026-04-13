@@ -6,17 +6,17 @@ from src.data.preprocess import split_stratified, make_sampling_preprocessor, sk
 from src.model.classifiers import make_adaboost
 from src.evaluation.metrics import compute_metrics
 
-RESULTS_DIR = Path("reports/tables")
+RESULTS_DIR = Path(__file__).resolve().parent / "reports" / "tables"
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def run_baselines():
+
     rows = []
 
     for name, loader in DATASETS.items():
         print(f"Running baseline on {name}...")
         X, y = loader()
-
         X = sklearn_missing(X)
 
         X_train, X_test, y_train, y_test = split_stratified(X, y)

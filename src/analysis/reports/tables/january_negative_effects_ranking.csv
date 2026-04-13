@@ -1,0 +1,13 @@
+metric,rank,sampler,mean_ratio
+overlap_ratio,1,borderline,0.19687095791478462
+overlap_ratio,2,smotenc,0.19976588548485655
+overlap_ratio,3,smote,0.20732804866805815
+overlap_ratio,4,adasyn,0.21545378557879144
+overlap_ratio,5,random,0.2439349640183251
+overlap_ratio,6,none,1.0
+variance_ratio,1,smotenc,0.8219175613779865
+variance_ratio,2,adasyn,0.853765736593374
+variance_ratio,3,smote,0.9384616807391003
+variance_ratio,4,borderline,0.9980682129645185
+variance_ratio,5,random,0.9994390167040981
+variance_ratio,6,none,1.0
