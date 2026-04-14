@@ -91,8 +91,8 @@ def load_bank(path: Path | None = None):
 
     if "y" not in df.columns:
         raise ValueError(
-            f"Nincs 'y' oszlop a bank-full.csv-ben. "
-            f"Oszlopok: {list(df.columns)}"
+            f"There's no 'y' column. "
+            f"Columns: {list(df.columns)}"
         )
 
     y = (df["y"].astype(str).str.strip() == "yes").astype(int)

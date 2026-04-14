@@ -81,7 +81,7 @@ def main() -> None:
     in_path = IN_DIR / "january_negative_effects.csv"
     if not in_path.exists():
         raise FileNotFoundError(
-            f"Hiányzik: {in_path.resolve()} (elobb futtasd a january_runner.py-t)"
+            f"Missing: {in_path.resolve()} (run january_runner.py before running this)"
         )
 
     df = pd.read_csv(in_path)

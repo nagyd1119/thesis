@@ -11,8 +11,8 @@ try:
     from scipy.stats import wilcoxon
 except Exception as e:
     raise ImportError(
-        "A december_runner.py futtatásához szükséges a SciPy. "
-        "Telepítés: pip install scipy"
+        "december_runner requires the scipy package to be installed. "
+        "Install: pip install scipy"
     ) from e
 
 
